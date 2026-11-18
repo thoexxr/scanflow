@@ -4,20 +4,30 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ScanFlow — 离线文档扫描 · 公式识别 · 证件照</title>
+<meta name="description" content="ScanFlow 是一款完全离线的 iOS 效率工具：文档/证件扫描、文字表格提取、数学公式转 LaTeX、智能证件照换底色，数据不上传服务器。">
 <style>
   :root { color-scheme: light dark; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
     line-height: 1.7; color: #1d1d1f; background: #f5f5f7; margin: 0;
   }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 72px 20px; text-align: center; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 56px 20px; text-align: center; }
   .logo { font-size: 56px; }
   h1 { font-size: 40px; margin: 8px 0 12px; letter-spacing: -1px; }
-  .sub { font-size: 19px; color: #555; max-width: 620px; margin: 0 auto 32px; }
-  .badges { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 56px; }
+  .sub { font-size: 19px; color: #555; max-width: 640px; margin: 0 auto 24px; }
+  .meta { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:28px; }
+  .tag { background:#fff; border:1px solid #e5e5ea; border-radius:999px; padding:6px 14px; font-size:13px; color:#333; }
+  .tag.cat { background:#e6f4ee; color:#0f5c40; border-color:#cdebd9; }
+  .badges { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
   .badge { background: #fff; border-radius: 14px; padding: 18px 22px; box-shadow: 0 1px 3px rgba(0,0,0,.06); min-width: 130px; }
   .badge .ic { font-size: 28px; }
   .badge p { margin: 6px 0 0; font-size: 14px; font-weight: 600; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:16px; margin:28px 0 36px; }
+  .gallery img { width:100%; border-radius:14px; box-shadow:0 4px 16px rgba(0,0,0,.10); }
+  .actions { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; text-decoration:none; font-size:15px; font-weight:600; border-radius:12px; padding:12px 22px; }
+  .btn-pri { background:#0071e3; color:#fff; }
+  .btn-sec { background:#fff; color:#0071e3; border:1px solid #d6dee8; }
   .links a { color: #0071e3; margin: 0 12px; font-size: 15px; }
 </style>
 </head>
@@ -27,6 +37,13 @@
   <h1>ScanFlow</h1>
   <p class="sub">完全离线的文档扫描与内容识别工具：扫描文书证件、提取文字表格图片、数学公式转 LaTeX、智能证件照换底色，一切都在你的设备上完成。</p>
 
+  <div class="meta">
+    <span class="tag cat">效率工具 / 办公扫描</span>
+    <span class="tag">iOS 18.0+</span>
+    <span class="tag">离线运行 · 不上传数据</span>
+    <span class="tag">3 天试用 · 一次买断</span>
+  </div>
+
   <div class="badges">
     <div class="badge"><div class="ic">📑</div><p>文档扫描</p></div>
     <div class="badge"><div class="ic">🔤</div><p>文字 / 表格</p></div>
@@ -35,9 +52,17 @@
     <div class="badge"><div class="ic">📤</div><p>多格式导出</p></div>
   </div>
 
-  <div class="links">
-    <a href="support.html">技术支持</a>
-    <a href="privacy.html">隐私政策</a>
+  <div class="gallery">
+    <img src="assets/shot1.jpg" alt="文档扫描主界面">
+    <img src="assets/shot2.jpg" alt="文字与表格提取">
+    <img src="assets/shot3.jpg" alt="智能证件照换底色">
+    <img src="assets/shot4.jpg" alt="PDF / Markdown 导出">
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-pri" href="https://apps.apple.com/us/app/scanflow-doc-scanner-ocr/id6824808211" target="_blank" rel="noopener">在 App Store 下载</a>
+    <a class="btn btn-sec" href="support.html">技术支持</a>
+    <a class="btn btn-sec" href="privacy.html">隐私政策</a>
   </div>
 </div>
 </body>
